@@ -478,5 +478,53 @@
   "bpm": 72,
   "meter": "4/4",
   "arrangement": "Red Rocks Worship"
+ },
+ {
+  "date": "2026-11-15",
+  "plan_id": "90162223",
+  "item_title": "AMAZING!",
+  "song_id": "30560549",
+  "pos": 1,
+  "key": "G",
+  "length": 264,
+  "bpm": 145,
+  "meter": "4/4",
+  "arrangement": "ELEVATION RHYTHM"
+ },
+ {
+  "date": "2026-11-15",
+  "plan_id": "90162223",
+  "item_title": "Goodness Of God",
+  "song_id": "20053699",
+  "pos": 2,
+  "key": "G",
+  "length": 241,
+  "bpm": 69,
+  "meter": "4/4",
+  "arrangement": "Jenn Johnson"
+ },
+ {
+  "date": "2026-11-15",
+  "plan_id": "90162223",
+  "item_title": "Here In The Presence",
+  "song_id": "19442352",
+  "pos": 3,
+  "key": "D",
+  "length": 428,
+  "bpm": 70,
+  "meter": "4/4",
+  "arrangement": "Elevation Worship"
+ },
+ {
+  "date": "2026-11-15",
+  "plan_id": "90162223",
+  "item_title": "O Come To The Altar",
+  "song_id": "13875951",
+  "pos": 4,
+  "key": "B",
+  "length": 270,
+  "bpm": null,
+  "meter": null,
+  "arrangement": "Default Arrangement"
  }
 ]
