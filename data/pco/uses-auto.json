@@ -526,5 +526,53 @@
   "bpm": null,
   "meter": null,
   "arrangement": "Default Arrangement"
+ },
+ {
+  "date": "2026-11-22",
+  "plan_id": "91722984",
+  "item_title": "Faithful Then Faithful Now- Chase Lead",
+  "song_id": "29018099",
+  "pos": 1,
+  "key": "G",
+  "length": 271,
+  "bpm": 107,
+  "meter": "4/4",
+  "arrangement": "Elevation Worship"
+ },
+ {
+  "date": "2026-11-22",
+  "plan_id": "91722984",
+  "item_title": "Graves Into Gardens- Chase lead",
+  "song_id": "18989518",
+  "pos": 2,
+  "key": "G",
+  "length": 451,
+  "bpm": 70,
+  "meter": "6/8",
+  "arrangement": "Elevation Worship"
+ },
+ {
+  "date": "2026-11-22",
+  "plan_id": "91722984",
+  "item_title": "How Great Thou Art- Chase LEad",
+  "song_id": "28072478",
+  "pos": 3,
+  "key": "G",
+  "length": 322,
+  "bpm": 58,
+  "meter": "4/4",
+  "arrangement": "Shane and Shane"
+ },
+ {
+  "date": "2026-11-22",
+  "plan_id": "91722984",
+  "item_title": "Gratitude- Stephanie lead",
+  "song_id": "25179530",
+  "pos": 4,
+  "key": "D",
+  "length": 333,
+  "bpm": 78,
+  "meter": "6/8",
+  "arrangement": "Brandon Lake"
  }
 ]
