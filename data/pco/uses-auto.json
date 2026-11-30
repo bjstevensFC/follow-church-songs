@@ -574,5 +574,53 @@
   "bpm": 78,
   "meter": "6/8",
   "arrangement": "Brandon Lake"
+ },
+ {
+  "date": "2026-11-29",
+  "plan_id": "91722985",
+  "item_title": "What An Awesome God- Jordan Lead",
+  "song_id": "28171744",
+  "pos": 1,
+  "key": "A",
+  "length": 219,
+  "bpm": 74,
+  "meter": "4/4",
+  "arrangement": "Phil Wickham"
+ },
+ {
+  "date": "2026-11-29",
+  "plan_id": "91722985",
+  "item_title": "Son Of Suffering- Jordan lead",
+  "song_id": "25070405",
+  "pos": 2,
+  "key": "B",
+  "length": 477,
+  "bpm": 67.5,
+  "meter": "4/4",
+  "arrangement": "Bethel Music"
+ },
+ {
+  "date": "2026-11-29",
+  "plan_id": "91722985",
+  "item_title": "Trust In God",
+  "song_id": "30078026",
+  "pos": 3,
+  "key": "A",
+  "length": 446,
+  "bpm": 74,
+  "meter": "6/8",
+  "arrangement": "Elevation Worship"
+ },
+ {
+  "date": "2026-11-29",
+  "plan_id": "91722985",
+  "item_title": "Jesus Have It All- Jordan Lead",
+  "song_id": "28643029",
+  "pos": 4,
+  "key": "D",
+  "length": 327,
+  "bpm": 80,
+  "meter": "4/4",
+  "arrangement": "Jeremy Riddle"
  }
 ]
